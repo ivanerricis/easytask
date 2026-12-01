@@ -28,7 +28,7 @@ export const DraftSaveStatus = ({ status, onRetry, className }: DraftSaveStatusP
                     <>
                         <AlertCircle className="size-3.5 text-destructive" aria-hidden />
                         <span className="text-destructive">{t("templateEditor.saveError")}</span>
-                        <Button type="button" variant="ghost" size="sm" className="h-6 px-2 text-xs" onClick={onRetry}>
+                        <Button type="button" variant="ghost" size="sm" className="h-7 px-2 text-xs" onClick={onRetry}>
                             {t("templateEditor.retry")}
                         </Button>
                     </>

@@ -178,7 +178,7 @@ export const AutomationEditor = ({ step, draft, groups, sections, titleOf, group
                                     options={allowedActions.map(type => ({ value: type, label: actionLabel(type) }))}
                                     onChange={type => setAction(index, defaultAction(type, sections, triggerSection, tags))} />
                                 <TooltipCustom text={t("automations.removeAction")}>
-                                    <Button variant="ghost" size="icon" type="button" aria-label={t("automations.removeAction")}
+                                    <Button variant="ghost" size="icon" className="size-9" type="button" aria-label={t("automations.removeAction")}
                                         onClick={() => onChange({ ...draft, actions: actions.filter((_, i) => i !== index) })}>
                                         <X />
                                     </Button>
