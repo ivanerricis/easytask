@@ -44,7 +44,7 @@ export const TemplateRow = ({ template, busy, editing, onCreateNote, onEdit, onD
                 {...rename.inputProps}
                 // The dialog does not close on Escape while the name is edited (see DialogTemplates)
                 data-template-rename=""
-                className="h-7 px-2 text-sm"
+                className="h-8 px-2 text-sm"
                 aria-label={t("common.name")}
                 aria-describedby={rename.error !== null ? `template-rename-error-${template.id}` : undefined}
             />

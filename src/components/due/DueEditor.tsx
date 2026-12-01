@@ -48,7 +48,7 @@ export function DueEditor({ value, onSave, onClear, saving = false }: DueEditorP
                     value={time}
                     onChange={event => setTime(event.target.value)}
                     aria-invalid={!validTime}
-                    className="w-32"
+                    className="h-8 w-32"
                 />
                 {time !== "" &&
                     <Button type="button" variant="ghost" size="sm" onClick={() => setTime("")}>{t("tasks.due.removeTime")}</Button>}
